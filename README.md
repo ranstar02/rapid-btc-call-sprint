@@ -1,8 +1,8 @@
 # rapid-btc-call-sprint
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
-[![make.fun rank](https://img.shields.io/badge/make.fun-rank-brightgreen)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
-[![make.fun reward](https://img.shields.io/badge/make.fun-reward-$2_USDC-gold)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
+[![make.fun · u-anii-rapid-btc-call-sprint-5befcdb8](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
+[![rank](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/ranstar02/rapid-btc-call-sprint/rank.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
+[![reward](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/ranstar02/rapid-btc-call-sprint/reward.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
 
 Bitcoin reclaims $48,000 by Monday — the break below $46,000 flushed leveraged longs, and spot buyers are absorbing every dip under $45,000.
 
