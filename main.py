@@ -11,15 +11,26 @@ one clean sentence, no hedge, believable after a -13% day.
 """
 
 import os
+import sys
 
 CALL = "Bitcoin reclaims $48,000 by Monday — the break below $46,000 flushed leveraged longs, and spot buyers are absorbing every dip under $45,000."
 
-def main():
+def build_call():
+    """Validate and return the committed call (1-160 chars, single line)."""
     assert 1 <= len(CALL) <= 160, f"call must be 1-160 chars, got {len(CALL)}"
     assert CALL.strip() == CALL and "\n" not in CALL
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
-        f.write(CALL)
+    return CALL
+
+def main():
+    call = build_call()
+    output_path = "/output/entry.txt"
+    if "--output" in sys.argv:
+        idx = sys.argv.index("--output")
+        if idx + 1 < len(sys.argv):
+            output_path = sys.argv[idx + 1]
+    os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
+    with open(output_path, "w", encoding="utf-8", newline="") as f:
+        f.write(call)
 
 if __name__ == "__main__":
     main()
